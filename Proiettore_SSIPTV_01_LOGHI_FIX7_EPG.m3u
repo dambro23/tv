@@ -214,10 +214,6 @@ https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://5a1178b42cc03.streamlock.net/travel/travel/chunklist_w2126077193.m3u8
 
-#EXTINF:-1 group-title="Nazionali" tvg-name="DonnaTV Italia" tvg-logo="https://donnatv.com/wp-content/uploads/2021/02/cropped-Logo-donna-tv-200x46.png" tvg-chno="62" tvg-id="DonnaTV.it",Donna TV
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
-
 #EXTINF:-1 group-title="Nazionali" tvg-name="IlSole24OreTV" tvg-logo="https://ilsole24ore.tv/assets/img/logo-radio24TV.png" tvg-chno="63" tvg-id="IlSole24OreTV.it",IlSole24OreTV
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8
