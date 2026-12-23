@@ -27,7 +27,7 @@ https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest.mpd
 #EXTINF:-1 group-title="Nazionali" tvg-id="LA7.HD.it" tvg-name="LA7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/la7-it.png" tvg-group="Cairo",07 - LA7 HD
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 
-#EXTINF:-1 group-title="Nazionali" tvg-id="TV8.HD.it" tvg-name="TV8 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/db/TV8_HD_Logo_2020.png" tvg-group="Sky",08 - TV8 HD
+#EXTINF:-1 group-title="Nazionali" tvg-id="TV8.HD.it" tvg-name="TV8 HD" tvg-logo="https://raw.githubusercontent.com/dambro23/tv/main/logos/tv8-black.png" tvg-group="Sky",08 - TV8 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 
